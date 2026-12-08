@@ -1,11 +1,15 @@
 import "./App.css";
 
-function Titile(){
+function Title(){
   return <h1>I am the title!</h1>
 }
 
 function App() {
-  return <button>Hello World!</button>;
+  return (
+  <div>
+    <Title/>
+  </div>
+  );
 }
 
 export default App
