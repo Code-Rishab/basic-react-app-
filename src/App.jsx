@@ -1,8 +1,6 @@
 import "./App.css";
 
-function Title(){
-  return <h1>I am the title!</h1>
-}
+import Title from "./Title.jsx";
 
 function Description(){
   return <h3>I am Description!</h3>
