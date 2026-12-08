@@ -1,6 +1,7 @@
 import "./App.css";
 
 import Title from "./Title.jsx";
+import Product from "./Product.jsx";
 
 function Description(){
   return <h3>I am Description!</h3>
@@ -8,11 +9,12 @@ function Description(){
 
 function App() {
   return (
-  <div>
-    <Title/>
-    <Description/>
-  </div>
+  <>
+    <Product />
+    <Product />
+    <Product />
+  </>
   );
 }
 
-export default App
+export default App;
